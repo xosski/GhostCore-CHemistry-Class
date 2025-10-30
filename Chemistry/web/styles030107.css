@@ -1,0 +1,72 @@
+body {
+	background: #ddd;
+	color: black;
+	font-family: verdana;
+	text-align: center; /* Hack for IE5/Win */
+	margin:50px 0px; /* Need to set body margin and padding to get consistency between browsers. */
+	padding:0px;
+	}
+
+a:link 	{ text-decoration: none; color: darkblue; }
+a:visited { text-decoration: none; color: darkblue; }
+a:hover	{ color: blue; background-color: #BCD; }
+
+TD {white-space: nowrap; font-size: 12px; text-align: left;}
+TT {white-space: pre;}
+
+p	{font-size: 12px;}
+h1	{margin: 0px; padding: 10px; background: #8AB; border: 1px solid #68A; font-size: 22px; font-family: 'trebuchet ms', 'Gill Sans', Verdana; }
+h2	{margin: 0px; padding: 10px; background: #8AB; border: 1px solid #68A; font-size: 20px; }
+h3	{margin: 0px; padding: 10px; font-size: 16px; }
+caption 	{ padding: 5px; font-weight: bold; }
+
+div.header 	{ margin: 0px auto; width: 750px; background: #CDE; border: 3px solid black; text-align: center; font-family: 'trebuchet ms', 'Gill Sans', Verdana; }
+div.header h4	{ margin: 0px; padding: 5px; font-size: 14px; }
+div.stdtxt 	{ margin: 20px auto; width: 750px; background: #CDE; border: 1px solid black; text-align: left; clear: both; }
+div.stdtxt p 	{ margin: 20px; text-align: justify;}
+div.refs	 	{ margin: 0px auto; width: 750px; background: #CDE; border: 1px solid black; text-align: left; clear: both; }
+div.refs ol li 	{ margin: 0px; padding: 0px; font-size: 12px; list-style-image: url(http://www.rhodium.ws/chemistry/web/bullet.gif); }
+
+div.spacer	{ clear: both; }
+div.right 		{ float: right; }
+div.left 		{ float: left; }
+
+.pic {
+	padding: 10px;
+	margin: 20px;
+	background: #ABC;
+	border: 2px solid #345;
+	}
+
+.tbl {
+	padding: 10px;
+	margin: 20px;
+	background: #ABC;
+	border: 2px solid #345;
+	}
+
+.exp {
+	background-color: #CCC;
+	padding: 10px;
+	margin: 20px;
+	clear: both;
+	border: thin dashed #036;
+    }
+
+.abstract {
+	background-color: #CCC;
+	padding: 10px;
+	margin: 20px 50px;
+	clear: both;
+	border: thin dotted #036;
+    }
+.abstract h2
+	{
+	font-family: 'trebuchet ms', 'Gill Sans', Verdana, Geneva, Helvetica, Arial, sans-serif;
+	text-transform: small-caps;
+	background: #CCC;
+	border: 0px ;
+	letter-spacing: 0.2em;
+	margin: 2px;
+	padding: 0px;
+	}
