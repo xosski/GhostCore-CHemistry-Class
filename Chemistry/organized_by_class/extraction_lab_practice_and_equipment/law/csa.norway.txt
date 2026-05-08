@@ -1,0 +1,311 @@
+------------------------------------------------------------------------
+                 Controlled Substances - Norway
+------------------------------------------------------------------------
+
+Som narkotika regnes etter forskriftenes § 2: 
+
+1. De stoffer og droger som er oppført i listen. 
+2. Salter og derivater av disse og mulige isomere, estere og etere av 
+   stoffene eller deres salter. 
+3. Preparater med innhold av stoffer eller droger på listen. 
+
+------------------------------------------------------------------------
+
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+           |   Konvensjon:     |            Merknader
+           |   N=Narkotika     |  Ved innførsel/  |         |
+           |  konv. av 1961    |  utførsel        |         |
+           |                   |  kreves:         | Forbudt | Unntak og
+Stoff      |   P=Konv. om      |------------------|  etter  | spesielle
+INN-navn   |   psykotrope      | Serti- | Eks-    | forskr. | bestemmel-
+(latin)    |   stoffer 1971    | fikat  | port-   |   § 4   | ser m.v.
+           |                   |        | deklara-|         | 
+           |  Schedule I-IV 6) |        | sjon    |         |  
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+
+Acetorphinum          N I         X                   X
+Acetyldihydrocodeinum N II+III    X 1)                        * Note 1 
+Acetylmethadolum      N I         X 
+Alfentanilum          N I         X 
+Allylprodinum         N I         X 
+Allobarbitalum        P IV 
+Alphacetylmethadolum  N I         X 
+Alphameprodinum       N I         X 
+Alphamethadolum       N I         X 
+Alphaprodinum         N I         X 
+Alprazolamum          P IV 
+Aminorex 5)           P IV        X                   X 
+Amobarbitalum         P III       X 
+Amphepramonum         P IV 
+Amphetaminum          P II        X                   X 2)    * Note 2
+Anileridinum          N I         X 
+Aprobarbitalum 
+Barbitalum            P IV 
+Benzethidinum         N I         X 
+Benzphetaminum        P IV        X                   X 
+Benzylmorphinum       N I         X 
+Betacetylmethadolum   N I         X 
+Betameprodinum        N I         X 
+Betamethadolum        N I         X 
+Betaprodinum          N I         X 
+Bezitramidum          N I         X 
+Bromazepamum          P IV 
+Brotizolam 5)         P IV 
+Bufoteninum                       X                   X 
+Buprenorphine         P III                 X 
+Buprenorphinum        P III                 X 
+Butabarbitalum        P IV 
+Butalbitalum          P III                 X 
+Camazepamum           P IV 
+Cannabis              N I+IV      X                   X      Med cannabis menes 
+                                                             de overjordiske 
+                                                             deler av alle vekster 
+                                                             av slekten cannabis 
+                                                             (unntatt frøene), hvis 
+                                                             harpiksen ikke er 
+                                                             ekstrahert. 
+
+Cannabisharpiks       N I+IV      X                   X 
+Catha edulis                      X 
+Cathinum              P III                 X 
+Cathinonum            P I         X                   X 
+Cetobemidonum         N I+IV      X 
+Chlordiazepoxidum     P IV 
+Chlorphenterminum                 X                   X 
+Clobazamum            P IV 
+Clobenzorexum 
+Clonazepamum          P IV 
+Clonitazenum          N I         X 
+Clorazeptatum         P IV 
+Clotiazepamum         P IV 
+Cloxazolamum          P IV 
+Cocablad              N I         X 
+Cocainum              N I         X 
+Codeinum              N II+III    X 1)                        * Note 1      
+Codoximum             N I         X 
+Cyclobarbitalum       P III                 X 
+Delorazepamum         P IV 
+Desomorphinum         N I+IV      X                   X 
+DET 4)                P I         X         X                 * Note 5
+Dexamphetaminum       P II        X                   X 
+Dextromoramidum       N I         X 
+Dextropropoxyphenum   N I+III     X 1)                        * Note 1
+Diacetylmorphinum 
+- se Heroin 
+Diampromidum          N I         X 
+Diazepamum            P IV 
+Diethylthiambutenum   N I         X 
+Difenoxinum           N I         X 
+Dihydrocodeinum       N II+III    X 1)                        * Note 1       
+Dihydromorphinum      N I         X 
+Dimenoxadolum         N I         X 
+Dimepheptanolum       N I         X 
+Dimethylthiambutenum  N I         X 
+Dioxaphetyli butyras  N I         X 
+Diphenoxylatum        N I+III     X 3)                        * Note 1 
+Dipipanonum           N I         X 
+DMA 4)                P I         X                   X       * Note 5 
+DMHP 4)               P I         X                   X       * Note 5
+DMT 4)                P I         X                   X       * Note 5
+DOB 4)                P I         X                   X       * Note 5
+DOET 4)               P I         X                   X       * Note 5
+DOM 4)                P I         X                   X       * Note 5
+Drotebanolum          N I         X 
+Ecgoninum             N I         X 
+Estazolamum           P IV 
+Ethclorvynolum        P IV 
+Ethinamatum           P IV 
+Ethyl loflazepatum    P IV 
+N-ethylamphetaminum   P IV 
+Ethylmethylthiam- 
+butenum               N I         X 
+Ethylmorphinum        N II+III    X 1)                        * Note 1 
+Eticyclidinum         P I         X                   X 
+Etonitazenum          N I         X 
+Etorphinum            N I         X                   X 
+Etoxeridinum          N I         X 
+Etryptamin 5)         P I         X                   X 
+Fencamfaminum         PIV 
+Fenetyllinum          P II        X                   X 
+Fenfluraminum 
+Fenproporexum         P IV 
+Fentanylum            N I         X 
+Fludiazepamum         P IV 
+Flunitrazepamum 5)    P III       X 
+Flurazepamum          P IV 
+Furethidinum          N I         X 
+Glutethimidum         P III                 X 
+Halazepamum           P IV 
+Haloxazolamum         P IV 
+Heptabarbitalum 
+Heroin                N I+IV      X                   X 
+Hexobarbarbitalum 
+Hydrocodonum          N I         X 
+Hydromorphinolum      N I         X 
+Hydromorphonum        N I         X 
+Hydroxypethidinum     N I         X 
+Isomethadonum         N I         X 
+Ketazolamum           P IV 
+Ketobemidone, se 
+Cetobemidonum 
+Khat. se Catha edulis 
+Koka-blad - se Coca blad 
+Lefetaminum           P IV        X                   X 
+Levamphethaminum      P II        X                   X 
+Levomethamphetaminum  P II        X                   X 
+Levomethorphanum      N I         X 
+Levomoramidum         N I         X 
+Levophenacylmorphanum N I         X 
+Levorphanolum         N I         X 
+Loprazolamum          P IV 
+Lorazepamum           P IV 
+Lormetazepamum        P IV 
+LSD, se Lysergidum 
+Lysergidum            P I         X                   X 
+Mazindolum            P IV        X                   X 
+MDA 4)                P I         X                   X     * Note 5
+MDMA 4)               P I         X                   X     * Note 5
+Mecloqualonum         P II        X 
+Medazepamum           P IV 
+Mefenorexum           P IV 
+Meprobamatum          P IV 
+Mescalinum            P I         X                   X 
+Mesocarb 5)           P IV        X                   X 
+Metazocinum           N I         X 
+Methadonum            N I         X 
+Methadonum- 
+intermediat           N I         X 
+Methcathinon 5)       P I         X                   X 
+Methamphetaminum      P II        X                   X 2)   * Note 2
+se note 2 
+Methaqualonum         P II        X 
+Metharbithalum 
+Methohexitalum 
+Methylaminorex        P I         X                   X 
+Methyldesorphinum     N I         X                   X 
+Methyldihydromor- 
+phinum                N I         X 
+Methylphenidatum      P II        X                   X 2)   * Note 2 
+se note 2 
+Methylphenobarbitalum P IV 
+Methyprylonum         P IV 
+Metoponum             N I         X 
+Midazolam             P IV 
+MMDA 4)               P I         X                   X 
+Moramidum-intermediat N I         X 
+Morpheridinum         N I         X 
+Morphinum             N I         X 
+Morphinum-N-oxidum    N I         X 
+Morphinum methobromi- 
+dum og andre 5-ver- 
+dige nitrogen-morfin- 
+derivater             N I         X 
+Myrophinum            N I         X 
+Nicocodinum           N II+III    X 1)                       * Note 1
+Nicodicodinum         N II+III    X 1)                       * Note 1 
+Nicomorphinum         N I         X 
+Nimetazepamum         P IV 
+Nitrazepamum          P IV 
+Noracymethadolum      N I         X 
+Norcodeinum           N II+III    X 1)                       * Note 1 
+Nordazepamum          P IV 
+Norlevorphanolum      N I         X 
+Normethadonum         N I         X 
+Normorphinum          N I         X 
+Norpipanonum          N I         X 
+Norpseudoephedrinum, 
+se Cathinum 
+Opium                 N I         X 
+Oxazepamum            P IV 
+Oxazolamum            P IV 
+Oxycodonum            N I         X 
+Oxymorphonum          N I         X 
+Parahexyl             P I         X                   X 
+PCE, se Eticyclidinum P I         X        X 
+PCPY, se PHP/ 
+Rolicyclidinum 
+Pemoline              P IV 
+Pentazocinum          P III                 X 
+Pentobarbitalum       P III                 X 
+Pethidinum            N I         X 
+Pethidinum - inter- 
+mediat A.B.C.         N I         X 
+Phenadoxonum          N I         X 
+Phenampromidum        N I         X 
+Phenazocinum          N I         X 
+Phencyclidinum        P II        X                   X 
+Phendimetrazinum      P IV        X                   X 
+Phenmetrazinum        P II        X                   X 
+Phenobarbitalum       P IV 
+Phenomorphanum        N I         X 
+Phenoperidinum        N I         X 
+Phenterminum          P IV        X        X 
+PHP se PCPY/Rolicyclidinum 
+Pholcodinum           N II + III  X 1)                       1 
+Piminodinum           N I         X 
+Pinazepamum           P IV 
+Pipradrolum           P IV        X                   X 
+Piritramidum          N I         X 
+PMA 4)                P I         X                   X      5. 
+Poppy straw           N I         X 
+Prazepanum            P IV 
+Proheptazinum         N I         X 
+Properidinum          N I         X 
+Propiramum            N II        X 
+Psilocinum            P I         X                   X 
+Psilocybe semilanceata                      X 
+Psilocybinum          P I         X                   X 
+Pyrovaleronum         P IV 
+Racemothorphanum      N I         X 
+Racemoramidum         N I         X 
+Racemorphanum         N I         X 
+Rolicyclidinum        P I         X                   X 
+Secbutabaritalum      P IV 
+Secobarbitalum        P II                   X 
+SPA, se Lefetaminum 
+Spiss fleinsopp - se 
+Psilocybe semilanceata            X 
+STP se DOM 
+Sufentanilum          N I         X 
+TCP, se Tenocyclidinum 
+Temazepamum           P IV 
+Tenocyclidinum        P I         X                   X 
+Tetrahydrocanna- 
+binolum               P II        X                   X 
+Tetrazepamum          P IV 
+Thebaconum            N I         X 
+Thebainum             N I         X 
+Thiopentalum 
+Tilidinum             N I         X 
+TMA 4)                P I         X                   X 
+Triazolamum           N I         X 
+Trimeperidinum        N I         X 
+Valmuehalm - se 
+Poppy straw 
+Vinylbarbitalum       P IV 
+Zipeprol 5)           P II         X                  X 
+
+
+0 Endret ved forskrift 23 nov 1995 nr 922. 
+
+Note:
+-----
+Note 1: Unntak for preparater
+Note 2: Tillatelse til forskrivning
+
+[...]
+
+Note 5: Kjemiske betegnelser (engelske) oppgitt av FN's narkotikakommisjon for en 
+        del stoffer som ikke har godkjente INN (International non-proprietary)-navn: 
+
+DET: N,N-dimethyltryptamine 
+DMA: 2,5-dimethoxyamphetamine 
+DMHP: 3-(1,2-dimethylheptyl)-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo(b,d)-pyran 
+DMT: N,N-dimethyltryptamine DOB: 2,5-dimethoxy-4-bromoamphetamine 
+DOET: 2,5-dimethoxy-4-ethylamphetamine 
+DOM/STP: 2-amino-1-(2,5-dimethoxy-4-methyl)-phenylpropane 
+MDA: 3,4-metylenedioxyamphetamine 
+MDMA: 3,4-metylenedioxymethamphetmine 
+MMDA: 5-methoxy-3,4-methylenedioxyamphetamine 
+PMA: Paramethoxyamphetamine 
+TMA: 3,4,5-trimethoxyamphetamine 
